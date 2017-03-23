@@ -1,1 +1,12 @@
-Welcome to the newbie_guide wiki!
+#### 欢迎使用 Telegram！
+
+本指南仅为刚接触 Telegram 的人提供基础入门指南，不保证涵盖全部内容。
+
+#### TODO
+- [ ] 基础指南
+- [ ] 社区礼仪
+- [ ] 寻找好友/群组
+- [ ] 常用资源（Telegram 企划介绍）
+- [ ] 保护自己（隐私&安全）
+- [ ] Telegram 故事
+- [ ] 开发者指南
