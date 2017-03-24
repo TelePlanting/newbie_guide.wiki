@@ -14,3 +14,19 @@
 1. 点击左上角的“☰”按钮，点选“Settings”；
 2. 不要管屏幕上有啥，直接用键盘输入“loadlang”这几个字符；
 3. 选择下载好的语言文件即可。
+
+#### macOS Swift
+1. 右键点击 Telegram 图标，打开包内容，打开 `Contents\Resources`；
+2. 新建名为 `zh.lproj` 的文件夹；
+3. 把下载下来的本地化文件改名为 `Localizable.strings` 放进 `zh.lproj` 文件夹里面即可。
+
+#### iOS
+1. 进入频道下载文件，并在下载完成后点击文件；
+2. 点选“Apply localization”；
+
+> 注：若出现错误、或汉化不完全，退出程序重启即可。
+
+#### Android
+1. 进入频道下载文件，并在下载完成后点击消息右上角的“三个小点”；
+2. 点选“Apply localization file”；
+3. 点选您想要使用的语言。
