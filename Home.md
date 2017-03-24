@@ -1,6 +1,7 @@
 #### 欢迎使用 Telegram！
 
 本指南仅为刚接触 Telegram 的人提供基础入门指南，不保证涵盖全部内容。
+如果您有兴趣关注 Telegram 的新闻，欢迎订阅[@TelePlanting](https://t.me/TelePlanting)！
 
 #### TODO
 - [ ] 基础指南
