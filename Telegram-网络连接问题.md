@@ -4,7 +4,7 @@
 
 Telegram Desktop 可在客户端中单独设置代理配置。
 
-#### 尚未登录状态
+#### 未登录状态
 
  1. 点击手机号码输入界面右上角的「SETTINGS」；
  2. 点击「Connection Type」后的连接方式；
@@ -18,8 +18,10 @@ Telegram Desktop 可在客户端中单独设置代理配置。
 
 ### macOS (native)、Android、iOS
 
-这三个平台的客户端均遵循系统代理设置，配置系统代理或您惯用的代理软件使 Telegram 流量通过代理服务器访问即可。
+这三个版本的 Telegram 客户端均遵循系统代理设置。
+
+配置系统代理或您惯用的代理软件使 Telegram 流量通过代理服务器访问即可。
 
 ### Web
 
-配置浏览器代理设置，通过浏览器访问 Telegram Web 即可。
+配置浏览器代理设置，通过浏览器访问 [Telegram Web](https://web.telegram.org/) 即可。
