@@ -4,7 +4,7 @@
 如果您有兴趣关注 Telegram 的新闻，欢迎订阅[@TelePlanting](https://t.me/TelePlanting)！
 
 #### TODO
-- [ ] 基础指南
+- [x] 基础指南
     - [x] Telegram 无法联网/登录问题
     - [x] 如何汉化
     - [x] 寻求社区帮助（质问式提问）
